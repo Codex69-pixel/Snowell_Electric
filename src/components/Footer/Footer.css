@@ -1,0 +1,94 @@
+.snowell-footer {
+  background-color: #0669f5;
+  color: white;
+  padding: 40px 20px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: auto;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-left h3 {
+  color: #ffcc00;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.tagline {
+  color: #a0c8ff;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.license {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.contact-info p {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  color: #ffcc00;
+  width: 20px;
+  display: inline-block;
+  text-align: center;
+}
+
+.emergency {
+  color: #ffcc00;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.hours {
+  margin-bottom: 15px;
+  color: #e6f2ff;
+}
+
+.contact-link {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  text-align: center;
+  color: #a0c8ff;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+  
+  .contact-info p {
+    justify-content: center;
+  }
+}
